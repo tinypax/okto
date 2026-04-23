@@ -1,0 +1,23 @@
+# Binaries
+bin/
+
+# Go
+*.exe
+*.dll
+*.so
+*.test
+*.out
+.go
+cover.out
+coverage.html
+bench_results.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local
+.DS_Store
+
